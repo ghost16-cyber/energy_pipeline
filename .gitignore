@@ -1,0 +1,35 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets
+.env
+*.env
+
+# Large data / archives
+*.zip
+data/*.txt
+data/*.csv
+data/*.parquet
+
+# Spark checkpoints
+streaming/checkpoints/
+checkpoints/
+checkpoint/
+
+# Models
+*.pkl
+*.joblib
+
+# Logs
+*.log
+logs/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
